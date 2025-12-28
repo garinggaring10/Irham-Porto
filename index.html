@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Portfolio Irham</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="hidden-scroll">
+
+    <div id="custom-cursor"></div>
+
+    <div id="boot-screen">
+        <div class="boot-logo">
+            <div class="logo-circle"></div>
+        </div>
+    </div>
+
+    <div class="background-container">
+        <div class="bg-layer active" id="bg-1">
+            <img src="fotolatar.jpg" alt="Background 1">
+        </div>
+        <div class="bg-layer" id="bg-2">
+            <img src="fotolatar2.jpg" alt="Background 2">
+        </div>
+    </div>
+    
+    <div class="background-blobs" id="blobs-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav id="navbar" class="reveal-element">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Works</a>
+    </nav>
+
+    <section id="home" class="container">
+        <div class="hero-content-wrapper">
+            <div class="hero-tag reveal-text" style="transition-delay: 0.1s;">Perkenalkan</div>
+            <h1 class="reveal-text" style="transition-delay: 0.2s;">Irham Muhammad Ghalib</h1>
+            <p class="hero-role reveal-text" style="transition-delay: 0.3s;">Mahasiswa Ilmu Politik UI | Photographer/Videographer & Tech Enthusiast</p>
+            
+            <div class="cta-group reveal-text" style="transition-delay: 0.4s;">
+                <a href="#" class="btn btn-primary">Download CV</a>
+                <a href="javascript:void(0)" onclick="openPortfolio()" class="btn btn-glass">Lihat Portfolio</a>
+                <a href="javascript:void(0)" onclick="openModal()" class="btn btn-glass">Hubungi Saya</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title scroll-reveal">Tentang Saya</h2>
+        <div class="grid-layout">
+            <div class="glass-panel about-photo-card scroll-reveal">
+                <img src="fotoganteng.jpg" alt="Irham Muhammad Ghalib" class="img-placeholder">
+            </div>
+            <div class="about-content">
+                <div class="glass-panel info-card scroll-reveal">
+                    <h3>Latar Belakang</h3>
+                    <p>Nama saya Irham. Saya memiliki minat besar pada ilmu politik, khususnya isu kebijakan publik, demokrasi, dan kajian pertahanan dalam konteks politik. Di luar itu, saya juga aktif di bidang kreatif seperti fotografi dan videografi.</p>
+                </div>
+                <div class="glass-panel info-card scroll-reveal">
+                    <h3>Minat Utama</h3>
+                    <ul class="interest-list">
+                        <li>Web Developing</li>
+                        <li>Photography</li>
+                        <li>Digital Media</li>
+                        <li>Defence Studies</li>
+                    </ul>
+                    <h3 style="margin-top: 20px;">Nilai Pendekatan Kerja</h3>
+                    <p>Percaya pada integritas data dan kekuatan visual. Mengutamakan riset mendalam yang disajikan dengan estetika komunikatif.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="container">
+        <h2 class="section-title scroll-reveal">Featured Works</h2>
+        <p class="scroll-reveal" style="color:var(--text-secondary); margin-bottom: 25px;">Akses seluruh arsip fotografi saya.</p>
+        
+        <div class="portfolio-single-link scroll-reveal">
+            <a href="https://drive.google.com/drive/folders/11GOogcduF0ylGWJ8DFOld4WNWcs9D6MQ" target="_blank" class="glass-panel portfolio-item-large">
+                <div class="portfolio-info text-center">
+                    <div class="portfolio-cat" style="font-size: 0.9rem;">ARSIP LENGKAP</div>
+                    <div class="portfolio-title" style="font-size: 1.4rem;">Buka Google Drive &rarr;</div>
+                    <p style="margin-top: 8px; font-size: 0.9rem; color: var(--text-secondary);">Kumpulan Portfolio Fotografi</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Irham MG. All Rights Reserved.</p>
+    </footer>
+
+    <div id="contactModal" class="modal-overlay">
+        <div class="modal-wrapper"> 
+            <div class="modal-content-ios">
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+                <h3 style="font-size: 1.4rem; margin-bottom: 10px; color: #fff;">Let's Connect</h3>
+                <div class="contact-list">
+                    <a href="https://instagram.com/irhamglb" target="_blank" class="contact-item-ios">
+                        <div class="icon-wrapper"><img src="ig.png"></div><span>Instagram</span>
+                    </a>
+                    <a href="https://line.me/ti/p/Jq_CTh6bsB" target="_blank" class="contact-item-ios">
+                        <div class="icon-wrapper"><img src="line.png"></div><span>Line ID</span>
+                    </a>
+                    <a href="mailto:garinggaring10@gmail.com" class="contact-item-ios">
+                        <div class="icon-wrapper"><img src="email.png"></div><span>Send Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="portfolioModal" class="modal-overlay">
+        <div class="modal-wrapper"> 
+            <div class="modal-content-ios portfolio-modal-size">
+                <span class="close-btn" onclick="closePortfolio()">&times;</span>
+                <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: #fff;">Mini Gallery</h3>
+                <div class="photo-collage">
+                    <img src="porto1.JPG" onclick="openLightbox(this.src)">
+                    <img src="porto2.jpg" onclick="openLightbox(this.src)">
+                    <img src="porto3.jpg" onclick="openLightbox(this.src)">
+                    <img src="porto4.jpg" onclick="openLightbox(this.src)">
+                </div>
+                <div style="margin-top: 20px;">
+                    <a href="https://drive.google.com/drive/folders/11GOogcduF0ylGWJ8DFOld4WNWcs9D6MQ" target="_blank" class="btn btn-primary" style="font-size: 0.85rem; padding: 10px 20px; width: 100%; display: block;">Lihat Drive &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="lightboxModal" class="lightbox-overlay" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img id="lightboxImage" src="" alt="Full View">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
